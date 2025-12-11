@@ -1,0 +1,54 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1b804063cbee4555bd51de633421782b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Pipeline customers_pipeline load step completed in 0.13 seconds\n1 load package(s) were loaded to destination duckdb and into dataset raw_data_20251211040719\nThe duckdb destination used duckdb:///D:\\python\\dltFundamentals\\customers_pipeline.duckdb location to store data\nLoad package 1765469239.3367534 is LOADED and contains no failed jobs\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Xbqa",
+      "code_hash": "611b8982d6de1da405848d4506af956d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Xbqa-0' random-id='87dd76a6-06da-b911-f7d2-04a2a410c6ab'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;id&#92;&quot;:&#92;&quot;50a2d1c4-d788-4498-a6f7-dd75d4db588f&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Stephanie Love&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;g2oLZnr0MFU5ig&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;438005c2-dd1d-48aa-8bfd-7fb06851b5f8&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Kristi Keller&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;yoBPpVLg3gnICA&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;5261268c-aa94-438a-921a-05efc0d414ac&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Allison Oliver&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;WV+f5Kk86jUBLg&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;f8486fce-bc07-4a4f-a6e9-ed6a06ba996c&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Nancy Austin&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;3pqZZjZOXd7ihA&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;341ed9b2-1760-4720-a1b1-42681d273c63&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Christy Rios&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;v8VXB8qdoYOBEw&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;2660b7ac-6c46-4392-8ddc-26194c532341&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Michael Mendoza&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;DEsNvN7pFtPa+w&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;7e52ce3f-191d-4d27-a0a8-76706fd6173c&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Beverly Peters&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;UT6D+oYn3BoHSw&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;0000bd8e-496c-42aa-9430-fea7f9bd6a96&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Connie Harrison&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;Tkg9ENxLZBa87g&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;3b47f466-5256-41a1-951c-efee13597676&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Carly Harris&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;H053WSuINyGYuw&#92;&quot;},{&#92;&quot;id&#92;&quot;:&#92;&quot;2480125c-2d37-405c-96b9-ca32b2c75b33&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Russell Mitchell&#92;&quot;,&#92;&quot;_dlt_load_id&#92;&quot;:&#92;&quot;1765469239.3367534&#92;&quot;,&#92;&quot;_dlt_id&#92;&quot;:&#92;&quot;1eHccPxHKrGC7w&#92;&quot;}]&quot;' data-total-rows='100' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;id&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;_dlt_load_id&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;_dlt_id&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ttFx",
+      "code_hash": "c97a6266f8c15fb12f212aee9d0c37ea",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
