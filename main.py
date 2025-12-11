@@ -1,6 +1,6 @@
 import dlt
 import requests
-
+import pandas
 
 def get_data():
 
@@ -20,7 +20,7 @@ def get_data():
 
 
 def main():
-    
+
     pipeline = dlt.pipeline(
     pipeline_name="customers_pipeline",
     destination="duckdb",
